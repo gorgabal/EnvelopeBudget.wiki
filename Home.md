@@ -3,16 +3,30 @@ EnvelopeBudget is a desktop software package to manage your budgets! As the name
  
 # Roadmap
 
-## V0.1
+## V0.1 (functional prototype)
 
-* 'envelopes'
-* accounts
+### MUST 
+* envelopes (add money to envelope)
+* accounts (have accounts and be able to record transactions)
 * transactions
+
+### SHOULD
+
 * functional user interface
+
+## V0.2 (Full functioning product)
+
+### MUST
+
+* all stuf from v0.1
+* adaptor for other apps (mobile, etc)
 * reconsile and clearing payments
 
-## V0.2
+### SHOULD 
 
-* more pretty user interface (consult with UX person)
-* reports and graphs. 
-* adaptor for other apps (mobile, etc)
+* pretty user interface (consult with UX person)
+* goals
+
+### MIGHT
+
+* various reports and graphs. 
